@@ -1,0 +1,26 @@
+<div class="app-container">
+    <!-- Navigation principale -->
+    <nav class="main-nav">
+        <h1>{{ title }}</h1>
+        <div class="nav-buttons">
+            <a routerLink="/angular21" routerLinkActive="active">Page Angular 21</a>
+            <button (click)="toggleView()" class="toggle-btn">
+                {{ showAngularJS ? 'Masquer' : 'Afficher' }} AngularJS
+            </button>
+        </div>
+    </nav>
+
+    <!-- Zone Angular 21 -->
+    <div class="angular21-zone" [class.hidden]="showAngularJS">
+        <router-outlet></router-outlet>
+    </div>
+
+    <!-- Zone AngularJS (embarquée) -->
+    <div class="angularjs-zone" [class.visible]="showAngularJS">
+        <div class="angularjs-wrapper">
+            <h2>Application AngularJS Legacy</h2>
+            <!-- C'est ici que l'app AngularJS sera rendue -->
+            <div id="angularjs-content"></div>
+        </div>
+    </div>
+</div>

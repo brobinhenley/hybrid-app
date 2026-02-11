@@ -1,0 +1,54 @@
+<div class="angular21-component">
+    <div class="header">
+        <h2>{{ title }}</h2>
+        <span class="badge">Angular 21</span>
+    </div>
+
+    <div class="content">
+        <section class="features-section">
+            <h3>Nouvelles fonctionnalités Angular 21</h3>
+            <ul class="features-list">
+                @for (feature of features; track $index){
+                    <li >
+                        <span class="checkmark">✓</span>
+                        {{ feature }}
+                    </li>
+                }
+            </ul>
+        </section>
+
+
+        <section class="users-section">
+            <div class="section-header">
+                <h3>Gestion des utilisateurs (Angular 21)</h3>
+                <button (click)="addUser()" class="add-btn">Ajouter un utilisateur</button>
+            </div>
+
+            <div class="users-grid">
+                @for (user of users; track user.id) {
+
+                    <div  class="user-card">
+                        <div class="user-id">#{{user.id}}</div>
+                        <div class="user-name">{{ user.name }}</div>
+                        <div class="user-role">{{ user.role }}</div>
+                    </div>
+                }
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-box">
+                <h4>📋 À propos de cette application</h4>
+                <p>
+                    Cette application démontre comment faire cohabiter AngularJS et Angular 21
+                    pendant une migration progressive. Utilisez le bouton en haut pour basculer
+                    entre les deux versions.
+                </p>
+                <p>
+                    <strong>Stratégie :</strong> Migrer progressivement route par route ou
+                    composant par composant sans interruption de service.
+                </p>
+            </div>
+        </section>
+    </div>
+</div>

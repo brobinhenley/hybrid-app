@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Hybrid App - AngularJS vers Angular 21</title>
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+    <body>
+        <!-- Le composant racine Angular 21 -->
+        <app-root></app-root>
+
+        <!-- Zone où l'app AngularJS sera bootstrappée -->
+        <div id="angularjs-app" ng-view style="display: none;"></div>
+        <!-- Template AngularJS (ne sera pas compilé par Angular) -->
+        <script type="text/ng-template" id="angularjs-main.html">
+            <div ng-controller="MainController as vm">
+                <h3>{{ vm.message }}</h3>
+                <p>Compteur: {{ vm.counter }}</p>
+                <button ng-click="vm.increment()">Incrémenter</button>
+
+                <div class="user-list">
+                    <h4>Liste des utilisateurs (depuis AngularJS)</h4>
+                    <ul>
+                        <li ng-repeat="user in vm.users">
+                            {{ user.name }} - {{ user.email }}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </script>
+    </body>
+</html>

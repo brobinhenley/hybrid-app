@@ -1,0 +1,133 @@
+.app-container {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.main-nav {
+  background-color: #1976d2;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+  h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  .nav-buttons {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+
+    a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: rgba(255,255,255,0.1);
+      }
+
+      &.active {
+        background-color: rgba(255,255,255,0.2);
+        font-weight: bold;
+      }
+    }
+
+    .toggle-btn {
+      background-color: #ff9800;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: #f57c00;
+      }
+    }
+  }
+}
+
+.angular21-zone {
+  padding: 2rem;
+  transition: opacity 0.3s;
+
+  &.hidden {
+    display: none;
+  }
+}
+
+.angularjs-zone {
+  display: none;
+  padding: 2rem;
+  background-color: #f5f5f5;
+  min-height: calc(100vh - 80px);
+
+  &.visible {
+    display: block;
+  }
+
+  .angularjs-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    h2 {
+      color: #e23237; // Couleur AngularJS
+      border-bottom: 2px solid #e23237;
+      padding-bottom: 0.5rem;
+    }
+
+    h3 {
+      color: #333;
+      margin-top: 1.5rem;
+    }
+
+    button {
+      background-color: #e23237;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 1rem;
+
+      &:hover {
+        background-color: #c1272d;
+      }
+    }
+
+    .user-list {
+      margin-top: 2rem;
+      
+      h4 {
+        color: #666;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+          padding: 0.5rem;
+          border-bottom: 1px solid #eee;
+          
+          &:hover {
+            background-color: #f9f9f9;
+          }
+        }
+      }
+    }
+  }
+}
